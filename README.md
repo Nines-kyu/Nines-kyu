@@ -68,13 +68,13 @@
 
 ---
 
-## 🌐 Connect with Me  
+<!--- ## 🌐 Connect with Me  
 <p align="center">
   <a href="https://github.com/nines-kyu">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <!-- Add more links (LinkedIn, Portfolio, etc.) here when you want -->
-</p>
+</p> --->
 
 <!---
 Nines-kyu/Nines-kyu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
