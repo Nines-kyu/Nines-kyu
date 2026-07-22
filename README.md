@@ -15,7 +15,7 @@
   </a>
   <br/>
     <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nines-kyu&layout=donut-vertical&bg_color=000000&title_color=FF914D&text_color=FFFFFF" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nines-kyu&layout=donut-vertical&bg_color=000000&title_color=FF914D&text_color=FFFFFF" />
   </a>
 </p>
 
