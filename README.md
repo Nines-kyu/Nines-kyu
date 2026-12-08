@@ -9,7 +9,9 @@
 
 ## 📊 GitHub Analytics  
 <p align="center">
+  
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark)
+
 </p>
 
 ---
