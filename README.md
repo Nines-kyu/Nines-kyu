@@ -42,12 +42,13 @@ A lightweight desktop download manager built in Python. Still in development, so
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Nines-kyu&theme=dark&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nines-kyu&theme=dark&hide_border=true" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark&hide_border=true" />
 </p>
+
 ---
 
 ## 🔧 Tech Stack
