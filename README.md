@@ -38,8 +38,11 @@ A lightweight desktop download manager built in Python. Still in development, so
 
 ## 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Nines-kyu&show_icons=true&theme=dark&hide_border=true" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=compact&langs_count=9&theme=dark&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Nines-kyu&show_icons=true&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark&hide_border=true" />
 </p>
 
 <p align="center">
