@@ -9,15 +9,7 @@
 
 ## 📊 GitHub Analytics  
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=%20Nines-kyu%20&theme=dark" alt="GitHub Streak" />
-  </a>
-  <br/>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nines-kyu&layout=donut-vertical&bg_color=000000&title_color=FF914D&text_color=FFFFFF" />
-  </a>
-</p>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Nines-kyu&layout=pie&langs_count=9&theme=dark)
 
 ---
 
