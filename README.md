@@ -21,9 +21,6 @@ A lightweight desktop download manager built in Python. Still in development, so
   <a href="https://github.com/Nines-kyu/nivora-releases/releases/latest">
     <img src="https://img.shields.io/github/v/release/Nines-kyu/nivora-releases?style=for-the-badge&label=Latest%20Release&color=ff914d" />
   </a>
-  <a href="https://github.com/Nines-kyu/nivora-releases/releases">
-    <img src="https://img.shields.io/github/downloads/Nines-kyu/nivora-releases/total?style=for-the-badge&label=Downloads&color=444444" />
-  </a>
 </p>
 
 ➡️ **[Download from Releases](https://github.com/Nines-kyu/nivora-releases/releases)**
